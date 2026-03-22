@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3 uid="uid://c6wo5dkpei0o1"]
+
+[ext_resource type="Texture2D" uid="uid://bi3lwgivppyi4" path="res://icon.svg" id="1_0e48y"]
+[ext_resource type="Script" uid="uid://divt28p0ics54" path="res://moneybutton.gd" id="2_0e48y"]
+[ext_resource type="Script" uid="uid://beet14b1ablrt" path="res://label.gd" id="3_epypp"]
+
+[node name="Node2D" type="Node2D"]
+
+[node name="MONEYBUTTON" type="Sprite2D" parent="."]
+position = Vector2(189.99998, 426.00003)
+scale = Vector2(1.109375, 2.2421875)
+texture = ExtResource("1_0e48y")
+script = ExtResource("2_0e48y")
+
+[node name="BUTTON" type="Button" parent="MONEYBUTTON"]
+anchors_preset = -1
+anchor_left = 0.148
+anchor_top = 0.085
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -75.73271
+offset_top = -71.08907
+offset_right = -69.40844
+offset_bottom = -67.790955
+grow_horizontal = 2
+grow_vertical = 2
+flat = true
+
+[node name="COUNTER" type="Label" parent="."]
+offset_left = 456.0
+offset_top = 509.0
+offset_right = 535.0
+offset_bottom = 558.0
+scale = Vector2(3.2, 2.3600001)
+text = "Label
+"
+horizontal_alignment = 1
+script = ExtResource("3_epypp")
+
+[connection signal="pressed" from="MONEYBUTTON/BUTTON" to="MONEYBUTTON" method="_on_button_pressed"]

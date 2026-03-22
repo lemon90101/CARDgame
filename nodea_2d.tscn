@@ -1,0 +1,35 @@
+[gd_scene load_steps=4 format=3 uid="uid://c10fkavdnqj4k"]
+
+[ext_resource type="Texture2D" uid="uid://ur3pic4a8tfd" path="res://SPRITES/cardpack.png" id="1_lx2p8"]
+
+[sub_resource type="Animation" id="Animation_yavsn"]
+resource_name = "OPEN"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_4e8uj"]
+_data = {
+&"OPEN": SubResource("Animation_yavsn")
+}
+
+[node name="Node2D" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(548, 305.00003)
+scale = Vector2(1.3046875, 1.46875)
+texture = ExtResource("1_lx2p8")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+&"": SubResource("AnimationLibrary_4e8uj")
+}

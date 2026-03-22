@@ -1,0 +1,60 @@
+[gd_scene load_steps=5 format=3 uid="uid://br3s2dnmt4j3n"]
+
+[ext_resource type="Texture2D" uid="uid://bi3lwgivppyi4" path="res://icon.svg" id="1_0llpg"]
+[ext_resource type="Script" uid="uid://duxo4brk8oy7u" path="res://main.gd" id="1_78rud"]
+[ext_resource type="Script" uid="uid://dfvgtbyc4eimd" path="res://icon.gd" id="2_a1u8q"]
+[ext_resource type="Script" uid="uid://f3l00v8r181m" path="res://icon_3.gd" id="4_rf5wo"]
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_78rud")
+
+[node name="Icon" type="Sprite2D" parent="."]
+position = Vector2(84.5, 213.5)
+scale = Vector2(0.8984375, 3.0546875)
+texture = ExtResource("1_0llpg")
+script = ExtResource("2_a1u8q")
+
+[node name="Button" type="Button" parent="Icon"]
+offset_left = -64.0
+offset_top = -64.98209
+offset_right = 59.54782
+offset_bottom = 65.309456
+
+[node name="Icon2" type="Sprite2D" parent="."]
+position = Vector2(376.00006, 71.00001)
+scale = Vector2(2.7265625, 0.71875)
+texture = ExtResource("1_0llpg")
+
+[node name="Button" type="Button" parent="Icon2"]
+anchors_preset = -1
+anchor_right = 0.98700005
+anchor_bottom = 1.0
+offset_left = -62.716347
+offset_top = -62.60871
+offset_right = -63.986458
+offset_bottom = -64.000015
+
+[node name="Label" type="Label" parent="."]
+offset_left = 890.00006
+offset_top = 32.0
+offset_right = 938.00006
+offset_bottom = 81.0
+scale = Vector2(4.4593444, 3.5078535)
+text = "0
+"
+
+[node name="Icon3" type="Sprite2D" parent="."]
+position = Vector2(1026.9999, 580)
+scale = Vector2(1.433594, 0.71875)
+texture = ExtResource("1_0llpg")
+script = ExtResource("4_rf5wo")
+
+[node name="Button" type="Button" parent="Icon3"]
+offset_left = -54.40863
+offset_top = -52.869568
+offset_right = 59.989197
+offset_bottom = 50.086975
+
+[connection signal="pressed" from="Icon/Button" to="Icon" method="_on_button_pressed"]
+[connection signal="pressed" from="Icon2/Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Icon3/Button" to="Icon3" method="_on_button_pressed"]
